@@ -26,5 +26,3 @@ bottom. Uncomment exactly one block, then `flutter pub get`.
 | A (default) | `inspector: ^4.0.0` from pub.dev, no override | bug REPRODUCES |
 | B | PR #29 `EArminjon:fix/improve-hit-test-precision` @ `a3b495a` | bug still reproduces |
 | C | PR #27 `zoskar:fix/render-object-traversal-filter` @ `8f223b8` | FIXED |
-
-Tested manually: A and B reproduce, C does not.

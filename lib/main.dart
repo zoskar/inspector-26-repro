@@ -36,23 +36,20 @@ class _ReproPageState extends State<ReproPage> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Text(
-              'Activate the inspector (format_shapes icon),\n'
-              'then tap any widget below.',
-              textAlign: TextAlign.center,
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 24),
+              child: Text(
+                'Activate the inspector (format_shapes icon),\n'
+                'then tap the empty box below to reproduce the bug.',
+                textAlign: TextAlign.center,
+              ),
             ),
             const SizedBox(height: 24),
             Container(
-              width: 160,
-              height: 80,
+              width: 240,
+              height: 240,
               color: Colors.indigo.shade100,
-              alignment: Alignment.center,
-              child: const Text('Tap me'),
             ),
-            const SizedBox(height: 16),
-            const Icon(Icons.star, size: 64, color: Colors.amber),
-            const SizedBox(height: 16),
-            ElevatedButton(onPressed: () {}, child: const Text('Or me')),
           ],
         ),
       ),

@@ -1,3 +1,7 @@
+# Local notes / harness config
+PRD.md
+.claude/
+
 # Miscellaneous
 *.class
 *.log
