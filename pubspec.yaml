@@ -1,0 +1,41 @@
+name: inspector_issue_26_repro
+description: "Minimal repro for kekland/inspector#26"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  inspector: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# To switch the inspector source, uncomment exactly ONE block below.
+# After changing, run `flutter pub get`.
+#
+# (A) Latest main on pub.dev — bug REPRODUCES (default if no override).
+#     Keep `dependency_overrides` commented out entirely.
+#
+# (B) PR #29 "fix: Improve hit test precision" — does NOT fix issue #26.
+# dependency_overrides:
+#   inspector:
+#     git:
+#       url: https://github.com/EArminjon/inspector.git
+#       ref: a3b495a496597becf095b8c95f4cda6f84a4e081
+#
+# (C) PR #27 "fix: exclude invisible render objects from hit-test traversal" — FIXES issue #26.
+# dependency_overrides:
+#   inspector:
+#     git:
+#       url: https://github.com/zoskar/inspector.git
+#       ref: 8f223b8e0d51ad0d10208c7e99e8234cc86400a4
+
+flutter:
+  uses-material-design: true
